@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda Seu Carro!</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+
+
+
+<body>
+
+<div class="form">
+<form >
+<h1 class="formu">FORMULÁRIO</h1>
+
+
+
+<hr class="linha">
+
+<h1>Venda Fácil seu Carro!</h1>
+<p class="paragrafo">Descreva as características e marque os opcionais que ele possui</p>
+
+
+<label for="titulo" class="titulolab">Título do Anúncio *</label>
+<input type="text" placeholder="Um Título para anunciar seu carro" minlength="1" maxlength="30" required>
+
+
+<label for="preco" class="precolab">Preço *</label>
+<input type="number" name="preco" class="precoin" placeholder="Defina o preço">
+    
+
+<label for="descricao" class="descricaolab" >Descrição *</label>
+<input type="text" class="descricaoin" required placeholder="Aqui, você coloca os detalhes do veículo, por exemplo: Se ele tem algum arranhão">
+
+<label for="marca" class="marcalab">Marca *</label>
+<input type="text" class="marcain" placeholder="Digite a marca do veículo">
+
+<label for="modelo" class="modelolab">Modelo *</label>
+<input type="text" name="modelo" placeholder="Digite o modelo do veículo">
+
+
+<label for="kilometro" class="kilolab">Kilometragem *</label>
+<input type="number" name="kilometro" placeholder="Digite a kilometragem do veículo">
+
+<label for="data" class="datalab">Data de Compra *</label>
+<input type="date">
+
+
+<div>
+<label for="cambio" class="cambiolab">Tipo de câmbio *</label>
+
+<div class="radio">
+<input type="radio" value="manual" name="cambio" class="manualin">
+<label for="manual" class="manuallab">Manual</label>
+<input type="radio" value="automatico" name="cambio" class="automaticoin">
+<label for="automatico" class="automaticolab">Automático</label>
+</div>
+
+<br>
+<br>
+<label for="opcoes" class="opcoeslab">Opcionais</label>
+<div class="radio">
+<input type="checkbox" name="opcoes[]" value="airbag" class="airbagin">
+<label for="airbag" class="airbaglab">Airbag</label>
+<input type="checkbox" name="opcoes[]" value="alarme" class="alarmein">
+<label for="alarme" class="alarmelab">Alarme</label>
+<input type="checkbox" name="opcoes[]" value="arcondicionado" class="arcondin">
+<label for="arcondicionado" class="arconlab">Ar Cond.</label>
+<br>
+<br>
+<label for="fotos">Fotos do Carro * </label>
+<br>
+<input type="file" name="fotos">
+
+</div>
+
+
+
+
+
+<br>
+<br>
+
+
+
+
+
+
+
+
+
+
+
+<input type="submit" value="ENVIAR" class="btn-send">
+
+</form>
+</div>
+
+
+
+
+<h1 class="cadastre">Cadastre seu veículo para vender mais rápido!</h1>
+
+
+
+</body>
+</html>

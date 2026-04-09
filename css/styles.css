@@ -1,0 +1,265 @@
+body{
+    padding-bottom: 80px;
+    border-top: 100px solid blue;
+    margin: 0px;
+    z-index:1;
+    background-color: rgba(255, 232, 232, 0.76);
+}
+.form {
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  z-index: 2;
+  background-color: white;
+  margin-top: -20px;
+  height: 1460px;
+  
+}
+
+
+
+.formu{
+width: 200px;
+  margin-left: 220px;
+  margin-right: auto;
+  z-index: 3;
+  background-color: white;
+  margin-top: -20px;
+  height: 200px;
+    font-family: roboto;
+    font-size: 15px;
+    color: blue;
+    font-weight: 300;
+    text-decoration: underline;
+    text-underline-offset: 19.3px;
+    text-decoration-thickness: 1.2px;
+    padding: 10px;
+    
+}
+.linha{
+
+margin-left: auto;
+  margin-right: auto;
+margin-top: -186px;
+ border: none;
+  height: 0.5px;
+  background-color: grey;
+  opacity: 0.6;
+}
+
+h1{
+
+font-family: roboto;
+padding-left: 20px;
+
+}
+
+.titulolab{
+
+    padding-top: 10px;
+}
+
+
+
+
+.paragrafo{
+
+    font-family: roboto;
+    padding-left: 20px;
+    font-size: 13px;
+    font-weight: 350;
+
+}
+
+label{
+padding-left: 20px;
+display: block;
+font-family: roboto;
+font-weight: 350;
+margin-bottom: 10px;
+
+}
+
+input{
+text-decoration: none;
+margin-left: 20px;
+width: 500px;
+border: none;
+border-bottom: 0.5px solid rgb(211, 186, 186);
+height:35px;
+
+}
+
+.precolab{
+ padding-top: 30px;
+
+
+}
+
+.precoin{
+height:35px;
+
+
+}
+
+.descricaolab{
+
+    padding-top: 30px;
+}
+
+.marcalab{
+
+padding-top: 30px;
+
+}
+
+.modelolab{
+
+    padding-top: 30px;
+}
+
+.kilolab{
+
+    padding-top: 30px;
+}
+
+.datalab{
+
+    padding-top: 30px;
+}
+
+.cambiolab{
+
+padding-top: 30px;
+
+}
+
+
+
+
+
+
+
+
+
+.autoin{
+
+margin-left: -50px;;
+
+}
+
+.manuallab{
+display: flex;
+margin-left:40px;
+margin-top: -25px;
+
+}
+
+.manualin{
+display: flex;
+margin-left:-100px;
+
+}
+
+
+.automaticolab{
+
+display:flex;
+margin-top: -25px;
+margin-left: 12px;
+
+}
+
+.automaticoin{
+
+display: flex;
+margin-left: -100px;
+
+}
+
+
+.btn-reset{
+
+width:560px;
+
+}
+
+.btn-reset:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #222;
+}
+
+.btn-reset:hover {
+  background-color: #818181;
+}
+
+
+.airbaglab{
+
+display: flex;
+margin-top: -30px;
+
+}
+
+.airbagin{
+display:flex;
+margin-top: 20px;
+margin-left: -150px;
+
+}
+
+
+.alarmein{
+display: flex;
+margin-left: -150px;
+margin-top: 40px;
+
+}
+
+.alarmelab{
+
+display: flex;
+margin-top: -30px;
+
+}
+
+.arcondin{
+
+display: flex;
+margin-left: -150px;
+margin-top: 40px;
+
+
+}
+
+.arconlab{
+
+display: flex;
+margin-top: -30px;
+
+}
+
+
+.btn-send{
+
+width:560px;
+height: 50px;
+background-color: green;
+}
+
+.btn-send:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #222;
+}
+
+.btn-send:hover {
+  background-color: darkgreen;
+}
+
+.cadastre{
+  z-index: 20;
+  margin-top: -1480px;
+  margin-left: -450px;
+  font-size: 20px;
+  color: white;
+}
